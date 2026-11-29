@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@alyt/core": "workspace:*",
-    "@vercel/analytics": "^2.0.1"
+    "@vercel/analytics": "^2.0.0"
   },
   "devDependencies": {
     "@types/react": "19.3.3",
