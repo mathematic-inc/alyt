@@ -10,13 +10,13 @@
     "@alyt/core": "latest",
     "@alyt/plugin-ga": "latest",
     "@alyt/react": "latest",
-    "next": ">=16.4.5",
+    "next": ">=16.4.6",
     "react": ">=19.3.1",
     "react-dom": ">=19.3.1"
   },
   "devDependencies": {
     "@alyt/codegen": "latest",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "^7.0.2"
   }
