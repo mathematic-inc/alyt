@@ -32,7 +32,7 @@
   "devDependencies": {
     "@types/react": "19.3.3",
     "next": "16.4.6",
-    "posthog-js": "^1.455.4",
+    "posthog-js": "^1.456.7",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "typescript": "7.0.2",
