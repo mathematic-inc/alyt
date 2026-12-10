@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "svelte": "^5.59.2",
     "turbo": "^2.11.13",
     "typescript": "^7.0.2",
